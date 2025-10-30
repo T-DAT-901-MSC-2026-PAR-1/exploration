@@ -1,0 +1,14 @@
+
+services:
+  jupyter:
+    build: .
+    ports:
+      - 8888:8888
+    volumes:
+      - ./:/app
+      - venv:/app/.venv
+    stdin_open: true
+    tty: true
+
+volumes:
+  venv:
